@@ -1,6 +1,6 @@
-# 插件护士 / QQ ChainScope 1.8.29
+# 插件护士 / QQ ChainScope 1.8.31
 
-**Qing Audio · 2026-12-02**
+**Qing Audio · 2026-12-05**
 
 ## 1. 产品介绍 / About the product
 
@@ -81,9 +81,9 @@ C/D 的 OVERLAY 以 dB 调整各路并分别显示图表，与 MIX 共用音量�
 
 C/D OVERLAY uses dB gains and separate source graphs, sharing gains with MIX. Eyes select display and Link participation; right-click gain blocks for independent MIX/OVERLAY mute. MASKING is off by default, with SENS 20 and REF SPL 75. Its frequency/time shading is experimental listening assistance and does not change audio automatically.
 
-配套中英文手册均为 1.8.29 版，各 68 页。直播测量和冻结见第 17–21 页，B Return 的相位与 EQ 见第 23–29 页，C/D 遮蔽分析见第 37 页起。第 68 页介绍怎样让 Agent 在后台读取轨道信息。
+配套中英文手册均为 1.8.31 版，各 68 页。B Return 在 Standalone 中使用本轨 Dry、混合干湿声及匹配输出响度的操作见第 13–16、22、25、27 页。直播测量和冻结见第 17–21 页，B Return 的相位与 EQ 见第 23–29 页，C/D 遮蔽分析见第 37 页起。第 68 页介绍怎样让 Agent 在后台读取轨道信息。
 
-Both 1.8.29 manuals have 68 pages. See pages 17–21 for live metering and Freeze, pages 23–29 for B Return phase correction and EQ, and page 37 onwards for masking analysis. Page 68 shows how to ask your agent about a track in the background.
+Both 1.8.31 manuals have 68 pages. See pages 13–16, 22, 25 and 27 for Standalone Dry/Wet, post-EQ loudness matching and the two output views. See pages 17–21 for live metering and Freeze, pages 23–29 for B Return phase correction and EQ, and page 37 onwards for masking analysis. Page 68 shows how to ask your agent about a track in the background.
 
 ### FINAL 规则 / FINAL Rules
 
@@ -137,22 +137,22 @@ QQ ChainScope is proprietary Qing Audio software and is not open source. Public 
 
 ## 3. 最新版本下载与说明书 / Latest downloads and manuals
 
-[QQ ChainScope 1.8.29](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/tag/v1.8.29)
+[QQ ChainScope 1.8.31](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/tag/v1.8.31)
 
-- [Windows x64 安装包 · VST3 / Windows x64 installer](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-Windows-x64-Setup.exe)
-- [macOS 通用安装包 · AU + VST3 / Mac installer for Intel and Apple Silicon](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-macOS-Universal-Setup.pkg)
-- [安装说明（中文版）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-Installation-Guide-Chinese.txt)
-- [Installation Guide (English)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-Installation-Guide-English.txt)
-- [用户手册（中文版，v1.8.29，68 页）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-User-Manual-Chinese.pdf)
-- [User Manual (English, v1.8.29, 68 pages)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.29/QQ-ChainScope-1.8.29-User-Manual-English.pdf)
+- [Windows x64 安装包 · VST3 / Windows x64 installer](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-Windows-x64-Setup.exe)
+- [macOS 通用安装包 · AU + VST3 / Mac installer for Intel and Apple Silicon](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-macOS-Universal-Setup.pkg)
+- [安装说明（中文版）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-Installation-Guide-Chinese.txt)
+- [Installation Guide (English)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-Installation-Guide-English.txt)
+- [用户手册（中文版，v1.8.31，68 页）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-User-Manual-Chinese.pdf)
+- [User Manual (English, v1.8.31, 68 pages)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.31/QQ-ChainScope-1.8.31-User-Manual-English.pdf)
 
-升级或重装前请保存工程，退出音频宿主。Windows 10/11 x64 运行 EXE，安装到 `C:\Program Files\Common Files\VST3`。macOS 11 及以上运行 PKG，安装到 `/Library/Audio/Plug-Ins/VST3` 和 `/Library/Audio/Plug-Ins/Components`。安装器自动清理默认目录中本产品的旧版，再安装 A/B/C/D 四件套。工程、预设和个人设置保留。重新打开宿主扫描插件，确认四个组件均为 1.8.29。
+升级或重装前请保存工程，退出音频宿主。Windows 10/11 x64 运行 EXE，安装到 `C:\Program Files\Common Files\VST3`。macOS 11 及以上运行 PKG，安装到 `/Library/Audio/Plug-Ins/VST3` 和 `/Library/Audio/Plug-Ins/Components`。安装器自动清理默认目录中本产品的旧版，再安装 A/B/C/D 四件套。工程、预设和个人设置保留。重新打开宿主扫描插件，确认四个组件均为 1.8.31。
 
-Save your session and quit audio hosts before upgrading or reinstalling. Run the EXE on Windows 10/11 x64 or the universal PKG on macOS 11 or later. Setup replaces known older ChainScope plug-ins in the standard directories and installs all four components. Projects, presets and settings are retained. Reopen your host, rescan and check that A/B/C/D all report 1.8.29.
+Save your session and quit audio hosts before upgrading or reinstalling. Run the EXE on Windows 10/11 x64 or the universal PKG on macOS 11 or later. Setup replaces known older ChainScope plug-ins in the standard directories and installs all four components. Projects, presets and settings are retained. Reopen your host, rescan and check that A/B/C/D all report 1.8.31.
 
-如果旧版 C、D 在 Logic Pro 里显示「验证失败」，安装 1.8.29 后请在「插件管理器」中选中 Qing Audio 的 C Mixboard、D Mixboard，点击「还原并重新扫描选定部分」。
+如果旧版 C、D 在 Logic Pro 里显示「验证失败」，安装 1.8.31 后请在「插件管理器」中选中 Qing Audio 的 C Mixboard、D Mixboard，点击「还原并重新扫描选定部分」。
 
-If Logic Pro previously marked C or D as failed, install 1.8.29, select C Mixboard and D Mixboard under Qing Audio in Plug-in Manager, and click Reset & Rescan Selection.
+If Logic Pro previously marked C or D as failed, install 1.8.31, select C Mixboard and D Mixboard under Qing Audio in Plug-in Manager, and click Reset & Rescan Selection.
 
 Mac 插件采用 ad-hoc 签名。本版 PKG 未经 Apple Developer ID 签名或公证；系统提示来源未验证时，请核对下载来源，并参阅安装说明。
 
@@ -163,6 +163,18 @@ GitHub 自动列出的 Source code ZIP/TAR 是这个公开文档仓库的快照�
 GitHub also lists Source code ZIP and TAR snapshots of this public documentation repository. To install the plug-ins, choose the EXE or PKG above.
 
 ## 4. 逐版本更新记录 / Version history
+
+### 1.8.31 · B Return 的 EQ 与响度匹配 / B Return EQ and loudness matching
+
+B Return 的 Wet EQ 位于 Wet 推子前。干湿混合后的声音先经过 Main EQ，再到 Main 推子。选好 EQ 频段后，仍可在 WET OUT 或 MAIN OUT 点 Match，让当前输出与原声的响度对齐。Standalone 下也可混合本轨原声与处理后的声音，停止或冻结后仍能查看调整后的波形、频谱和表头。
+
+On B Return, Wet EQ comes before the Wet fader. The Dry/Wet blend passes through Main EQ and then the Main fader. After selecting an EQ range, use Match in WET OUT or MAIN OUT to match that output to the original. In Standalone you can blend the track input with the processed signal and inspect changes to the waveform, spectrum and meters while stopped or frozen.
+
+### 1.8.30 · 移除 Send 后继续在本轨工作 / Keep working after removing a Send
+
+移除 A Send 后，B Return 会提示连接中断并保留设置。手动选择 None [Standalone]，本轨输入即成为 Dry，可继续使用已学的 EQ 曲线，并在频谱和 Wave Scope 比较本轨处理前后的声音。
+
+After removing A Send, B Return reports the disconnected Group and retains its settings. Choose None [Standalone] to use the local input as Dry, keep using the learned EQ curves, and compare the track before and after processing in the spectrum and Wave Scope.
 
 ### 1.8.29 · 宿主自动化与路由 / Host automation and routing
 
