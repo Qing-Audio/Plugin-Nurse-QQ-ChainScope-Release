@@ -1,6 +1,6 @@
-# 插件护士 / QQ ChainScope 1.8.38
+# 插件护士 / QQ ChainScope 1.8.41
 
-**Qing Audio · 2026-12-12**
+**Qing Audio · 2026-12-19**
 
 ## 1. 产品介绍 / About the product
 
@@ -85,9 +85,9 @@ C/D 的 OVERLAY 以 dB 调整各路并分别显示图表，与 MIX 共用音量�
 
 C/D OVERLAY uses dB gains and separate source graphs, sharing gains with MIX. Eyes select display and Link participation; right-click gain blocks for independent MIX/OVERLAY mute. MASKING is off by default, with SENS 20 and REF SPL 75. Its frequency/time shading is experimental listening assistance and does not change audio automatically.
 
-配套中英文手册均为 1.8.38 版，各 68 页。ECO / FULL 的单独切换、全局切换和新插件的初始模式见第 30–31 页。B Return 在 Standalone 中使用本轨 Dry、混合干湿声及匹配输出响度的操作见第 13–16、22、25、27 页。直播测量和冻结见第 17–21 页，B Return 的相位与 EQ 见第 23–29 页，C/D 遮蔽分析见第 37 页起。第 68 页介绍怎样让 Agent 在后台读取轨道信息。
+配套中英文手册均为 1.8.41 版，各 68 页。信号较弱时，可以在频谱上按住 Shift 滚动滚轮，上下移动曲线。右键单击即可复位，详见第 10 页。ECO / FULL 的单独切换、全局切换和新插件的初始模式见第 30–31 页。B Return 在 Standalone 中使用本轨 Dry、混合干湿声及匹配输出响度的操作见第 13–16、22、25、27 页。直播测量和冻结见第 17–21 页，B Return 的相位与 EQ 见第 23–29 页，C/D 遮蔽分析见第 37 页起。第 68 页介绍怎样让 Agent 在后台读取轨道信息。
 
-Both 1.8.38 manuals have 68 pages. See pages 30–31 for local and global ECO / FULL controls and the starting mode for new instances. See pages 13–16, 22, 25 and 27 for Standalone Dry/Wet, post-EQ loudness matching and the two output views. See pages 17–21 for live metering and Freeze, pages 23–29 for B Return phase correction and EQ, and page 37 onwards for masking analysis. Page 68 shows how to ask your agent about a track in the background.
+Both 1.8.41 manuals have 68 pages. Page 10 shows how to bring quiet signals into view with Shift and the mouse wheel, then right-click to reset the spectrum. See pages 30–31 for local and global ECO / FULL controls and the starting mode for new instances. See pages 13–16, 22, 25 and 27 for Standalone Dry/Wet, post-EQ loudness matching and the two output views. See pages 17–21 for live metering and Freeze, pages 23–29 for B Return phase correction and EQ, and page 37 onwards for masking analysis. Page 68 shows how to ask your agent about a track in the background.
 
 ### FINAL 规则 / FINAL Rules
 
@@ -141,24 +141,24 @@ QQ ChainScope is proprietary Qing Audio software and is not open source. Public 
 
 ## 3. 最新版本下载与说明书 / Latest downloads and manuals
 
-[QQ ChainScope 1.8.38](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/tag/v1.8.38)
+[QQ ChainScope 1.8.41](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/tag/v1.8.41)
 
-- [Windows x64 安装包 · VST3 / Windows x64 installer](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-Windows-x64-Setup.exe)
-- [macOS 通用安装包 · AU + VST3 / Mac installer for Intel and Apple Silicon](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-macOS-Universal-Setup.pkg)
-- [安装说明（中文版）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-Installation-Guide-Chinese.txt)
-- [Installation Guide (English)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-Installation-Guide-English.txt)
-- [用户手册（中文版，v1.8.38，68 页）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-User-Manual-Chinese.pdf)
-- [User Manual (English, v1.8.38, 68 pages)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.38/QQ-ChainScope-1.8.38-User-Manual-English.pdf)
+- [Windows x64 安装包 · VST3 / Windows x64 installer](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-Windows-x64-Setup.exe)
+- [macOS 通用安装包 · AU + VST3 / Mac installer for Intel and Apple Silicon](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-macOS-Universal-Setup.pkg)
+- [安装说明（中文版）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-Installation-Guide-Chinese.txt)
+- [Installation Guide (English)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-Installation-Guide-English.txt)
+- [用户手册（中文版，v1.8.41，68 页）](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-User-Manual-Chinese.pdf)
+- [User Manual (English, v1.8.41, 68 pages)](https://github.com/Qing-Audio/Plugin-Nurse-QQ-ChainScope-Release/releases/download/v1.8.41/QQ-ChainScope-1.8.41-User-Manual-English.pdf)
 
-升级或重装前请保存工程，退出音频宿主。Windows 10/11 x64 运行 EXE，安装到 `C:\Program Files\Common Files\VST3`。macOS 11 及以上运行 PKG，安装到 `/Library/Audio/Plug-Ins/VST3` 和 `/Library/Audio/Plug-Ins/Components`。安装器自动清理默认目录中本产品的旧版，再安装 A/B/C/D 四件套。工程、预设和个人设置保留。重新打开宿主扫描插件，确认四个组件均为 1.8.38。
+升级或重装前请保存工程，退出音频宿主。Windows 10/11 x64 运行 EXE，安装到 `C:\Program Files\Common Files\VST3`。macOS 11 及以上运行 PKG，安装到 `/Library/Audio/Plug-Ins/VST3` 和 `/Library/Audio/Plug-Ins/Components`。安装器自动清理默认目录中本产品的旧版，再安装 A/B/C/D 四件套。工程、预设和个人设置保留。重新打开宿主扫描插件，确认四个组件均为 1.8.41。
 
-Save your session and quit audio hosts before upgrading or reinstalling. Run the EXE on Windows 10/11 x64 or the universal PKG on macOS 11 or later. Setup replaces known older ChainScope plug-ins in the standard directories and installs all four components. Projects, presets and settings are retained. Reopen your host, rescan and check that A/B/C/D all report 1.8.38.
+Save your session and quit audio hosts before upgrading or reinstalling. Run the EXE on Windows 10/11 x64 or the universal PKG on macOS 11 or later. Setup replaces known older ChainScope plug-ins in the standard directories and installs all four components. Projects, presets and settings are retained. Reopen your host, rescan and check that A/B/C/D all report 1.8.41.
 
-如果旧版 C、D 在 Logic Pro 里显示「验证失败」，安装 1.8.38 后请在「插件管理器」中选中 Qing Audio 的 C Mixboard、D Mixboard，点击「还原并重新扫描选定部分」。
+如果旧版 C、D 在 Logic Pro 里显示「验证失败」，安装 1.8.41 后请在「插件管理器」中选中 Qing Audio 的 C Mixboard、D Mixboard，点击「还原并重新扫描选定部分」。
 
-If Logic Pro previously marked C or D as failed, install 1.8.38, select C Mixboard and D Mixboard under Qing Audio in Plug-in Manager, and click Reset & Rescan Selection.
+If Logic Pro previously marked C or D as failed, install 1.8.41, select C Mixboard and D Mixboard under Qing Audio in Plug-in Manager, and click Reset & Rescan Selection.
 
-Mac 插件采用 ad-hoc 签名。本版 PKG 未经 Apple Developer ID 签名或公证；系统提示来源未验证时，请核对下载来源，并参阅安装说明。
+Mac 插件采用 ad-hoc 签名。本版 PKG 未经 Apple Developer ID 签名或公证。系统提示来源未验证时，请核对下载来源，并参阅安装说明。
 
 Mac plug-ins carry ad-hoc signatures. The PKG is unsigned and has not been notarized by Apple. If macOS prompts you to verify the developer, check the download source and see the installation guide.
 
@@ -167,6 +167,24 @@ GitHub 自动列出的 Source code ZIP/TAR 是这个公开文档仓库的快照�
 GitHub also lists Source code ZIP and TAR snapshots of this public documentation repository. To install the plug-ins, choose the EXE or PKG above.
 
 ## 4. 逐版本更新记录 / Version history
+
+### 1.8.41 · 停播与冻结后的波形 / Waveforms after Stop or Freeze
+
+B Return 停播或按下 FREEZE 后，拖动 WET OUT 推子时，Before 和 Wet 的波形曾经会只剩末尾一小段。现在整段波形会留在原来的时间位置，Wet 随推子变化。调整 MAIN OUT 的干湿比例时，波形仍按两路声音的实际叠加结果显示。
+
+After Stop or FREEZE in B Return, moving the WET OUT fader could leave only the tail of the Before and Wet waveforms. Both traces now keep their positions, and Wet follows the fader. Changing Dry/Wet in MAIN OUT still shows how the two signals add or cancel.
+
+### 1.8.40 · 频谱平移与界面刷新 / Spectrum view and display performance
+
+在 B Return、C Mixboard 和 D Mixboard 的频谱上按住 Shift 滚动滚轮，可上下移动曲线，看清电平较低的信号。右键单击频谱恢复默认视图。显示位置不影响声音和测量值。减少了重复绘图和 D Mixboard 查询音源的次数。Wave Scope 仍用 Shift 加滚轮左右平移，右键恢复全览。
+
+In the spectrum on B Return, C Mixboard and D Mixboard, hold Shift and scroll to move quiet signals into view. Right-click to reset the vertical position. Audio and measurements stay unchanged. The panels skip redundant redraws, and D Mixboard makes fewer source queries. In Wave Scope, Shift and scroll still pans horizontally and a right-click restores the full view.
+
+### 1.8.39 · Multi 侧链时序 / Multi sidechain timing
+
+A、B、C 支持超级压缩 1.5.6 与超级分段压缩 1.5.5 的实时延迟补偿。只接收插件护士信号时，无需开启宿主的侧链输入。
+
+A, B and C support real-time latency compensation for Super Compression 1.5.6 and Super Multiband Compression 1.5.5. The DAW sidechain input can stay off when using only ChainScope sources.
 
 ### 1.8.38 · 记住 ECO / FULL 选择 / Remember your analysis mode
 
